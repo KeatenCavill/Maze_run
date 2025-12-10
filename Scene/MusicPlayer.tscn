@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://bmccqc847ntme"]
+
+[ext_resource type="AudioStream" uid="uid://bl4ktlfwmd7yw" path="res://Asset/retroindiejosh_mp07-chiptune2_wav/castle-unknown.wav" id="1_yupbq"]
+
+[node name="MusicPlayer" type="Node"]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("1_yupbq")
+volume_db = -7.0
+autoplay = true

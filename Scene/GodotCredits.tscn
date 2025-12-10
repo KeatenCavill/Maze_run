@@ -1,0 +1,37 @@
+[gd_scene load_steps=2 format=3 uid="uid://bbs7xy6kea05"]
+
+[ext_resource type="Script" uid="uid://c545wty0bxk7m" path="res://Script/GodotCredits.gd" id="1_lvj52"]
+
+[node name="GodotCredits" type="Node2D"]
+script = ExtResource("1_lvj52")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 500.0
+offset_bottom = 5000.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(28.88, 1)
+color = Color(0, 0, 0, 1)
+
+[node name="CreditsContainer" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Line" type="Label" parent="CreditsContainer"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_right = 1153.0
+offset_bottom = 649.0
+grow_horizontal = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 50
+text = "Times up !"
+horizontal_alignment = 1
